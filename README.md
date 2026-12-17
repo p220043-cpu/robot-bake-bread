@@ -17,4 +17,4 @@ produces byte-identical output (fixed random seed for the flour dust).
 ![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/p220043-cpu/robot-bake-bread/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/p220043-cpu/robot-bake-bread/reward.svg)
 
-Bounty: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+[View this bounty on make.fun](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
