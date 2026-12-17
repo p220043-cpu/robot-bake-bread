@@ -12,3 +12,9 @@ Run:
 Writes `/output/entry.png` — a 1024×1024 PNG under 1 MiB. Running it twice
 produces byte-identical output (fixed random seed for the flour dust).
 `entry.png` in this folder is a sample of the generated output.
+
+![make.fun badge](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/p220043-cpu/robot-bake-bread/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/p220043-cpu/robot-bake-bread/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
